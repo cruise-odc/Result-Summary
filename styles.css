@@ -157,3 +157,47 @@ span {
 .continue-btn:hover {
  background: #166ba7;
 }
+
+
+@media (max-width: 530px) {  
+  .container {
+ display: grid;
+ grid-column: 1fr 1fr;
+ background: #fff;
+ border-radius: 15px;
+ box-shadow: 0 10px 20px rgba(0, 0, 0, 0.1);
+ overflow: hidden;
+}
+
+.result-section {
+  border-bottom-left-radius: 20px;
+  border-bottom-right-radius: 20px;
+}
+.great-text {
+  margin-bottom: 20px;
+}
+.summary-section {
+  margin-left: 20px;
+}
+.summary-item1 {
+  width: 200px;
+  padding: 15px 10px;
+  margin-top: -25px;
+}
+.summary-item2 {
+  width: 200px;
+  padding: 15px 10px;
+}
+.summary-item3 {
+  width: 200px;
+  padding: 15px 10px;
+}
+.summary-item4 {
+  width: 200px;
+  padding: 15px 10px;
+}
+
+.continue-btn {
+  margin-left: 10px;
+}
+}
